@@ -1,35 +1,22 @@
-# Project Responsive Web Design using Bootstrap
-## Date:
+# Student Timetable
 
-## AIM:
-To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
+A responsive weekly class timetable and subject reference page built with HTML, CSS, and Bootstrap 5.
 
+## Run locally
 
-## DESIGN STEPS:
+Open `index.html` in a modern web browser. Bootstrap CSS and JavaScript are loaded from jsDelivr, so an internet connection is needed for the responsive navigation menu and Bootstrap styling.
 
-### Step 1:
-Clone the repository from GitHub.
+## Features
 
-### Step 2:
-Create Django Admin project.
+- Weekly Monday–Saturday timetable with a shared lunch slot and highlighted free periods.
+- Subject list with course codes and full names.
+- Responsive navigation and horizontally scrollable tables on smaller screens.
+- Accessible table headings and labels.
 
-### Step 3:
-Create a New App under the Django Admin project.
+## Screenshot
 
-### Step 4:
-Insert the necessary CSS and JavaScript files as external in order to use Bootstrap.
+![Student timetable page](screenshots/student-timetable.png)
 
-### Step 5:
-Create a HTML file and include the needed Bootstrap components.
+## Result
 
-### Step 6:
-Publish the website in the LocalHost.
-
-## PROGRAM :
-
-
-## OUTPUT:
-
-
-## RESULT:
-The Project for responsive web design using Bootstrap is completed successfully.
+The Student Timetable page is implemented and ready to run locally.
